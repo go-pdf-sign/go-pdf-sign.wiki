@@ -23,7 +23,7 @@ The go-pdf-sign/pdfvalidate proofs that:
 
 _A PAdES baseline signature conformant to B-T level shall be a baseline signature conformant to B-B level for which a_
 _Trust Service Provider has generated a trusted token (time-stamp token) proving that the signature itself actually existed_
-_at a certain date and time. _
+_at a certain date and time._
 
 The go-pdf-sign/pdfvalidate proofs that:
 - PAdES: a timestamp is included in the signature object
@@ -49,13 +49,14 @@ The go-pdf-sign/pdfvalidate proofs that:
 ## PAdES B-LTA Level Conformance
 
 _A PAdES baseline signature conformant to B-LTA level shall be a baseline signature conformant to B-LT level to_
-_which one or more DTS dictionaries have been added. _
+_which one or more DTS dictionaries have been added._
 
 To reach B-LTA compliance level, the signed PDF must be additionally timestamped.
 
 These requirements are out of scope for the go-pdf-sign/pdfvalidate.
 
 References:
+
 https://www.adobe.com/content/dam/acom/en/devnet/pdf/pdfs/PDF32000_2008.pdf
 https://www.etsi.org/deliver/etsi_ts/119100_119199/11914402/02.01.01_60/ts_11914402v020101p.pdf
 https://www.etsi.org/deliver/etsi_en/319100_319199/31914201/01.01.00_30/en_31914201v010100v.pdf
