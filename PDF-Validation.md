@@ -28,7 +28,7 @@ The go-pdf-sign/pdfvalidate proofs that:
 - Trust: the timestamp is valid (_TODO elaborate_)
 - Trust: the certificate signing the timestamp is trusted (according to either default or custom TrustedAnchors list)
 
-## PAdES B-LT Level Conformance (part of the go-pdf-sign signed pdf validation)
+## PAdES B-LT Level Conformance
 
 _A PAdES baseline signature conformant to B-LT level shall be a baseline signature conformant to B-T level to which_
 _values of certificates and values of certificate status used to validate the signature have been added in the DSS and_
