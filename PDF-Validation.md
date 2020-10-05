@@ -1,5 +1,3 @@
-# PAdES Compliance
-
 We can categorise the signed PDF validation checks on three levels:
 
 1. **PDF** is valid according to the PDF standard
